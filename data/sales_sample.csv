@@ -1,0 +1,16 @@
+sale_id,sale_date,customer_id,customer_name,region,product_id,product_name,category,quantity,unit_price,updated_at
+S001,2025-01-05,C01,  ahmed hassan ,cairo,P01,laptop stand,accessories,2,25.00,2025-01-05T10:00:00
+S002,2025-01-06,C02,sara ali,alexandria,P02,usb-c hub,accessories,1,40.00,2025-01-06T11:00:00
+S003,2025-01-07,C03,omar khaled,giza,P03,mechanical keyboard,peripherals,1,85.50,2025-01-07T09:30:00
+S004,2025-01-08,C01,ahmed hassan,cairo,P03,mechanical keyboard,peripherals,3,85.50,2025-01-08T14:00:00
+S005,2025-01-09,C04,lina mostafa,cairo,P04,monitor 27in,displays,2,210.00,2025-01-09T16:45:00
+S006,2025-01-10,C02,sara ali,alexandria,P01,laptop stand,accessories,4,25.00,2025-01-10T12:00:00
+S006,2025-01-10,C02,sara ali,alexandria,P01,laptop stand,accessories,5,25.00,2025-01-11T08:00:00
+S007,2025-01-11,C05,youssef adel,giza,P02,usb-c hub,accessories,0,40.00,2025-01-11T10:10:00
+S008,not-a-date,C03,omar khaled,giza,P04,monitor 27in,displays,1,210.00,2025-01-12T10:00:00
+S009,2025-01-13,,nobody,cairo,P01,laptop stand,accessories,1,25.00,2025-01-13T10:00:00
+S010,2025-01-14,C04,lina mostafa,alexandria,P02,usb-c hub,accessories,2,40.00,2025-01-14T15:20:00
+S011,2025-01-15,C06,mona said,cairo,P05,webcam hd,peripherals,1,55.00,2025-01-15T09:00:00
+S012,2025-01-16,C01,ahmed hassan,cairo,P04,monitor 27in,displays,1,210.00,2025-01-16T13:30:00
+S013,2025-01-17,C06,mona said,cairo,P05,webcam hd,peripherals,-2,55.00,2025-01-17T09:00:00
+S014,2025-01-18,C03,omar khaled,giza,P05,webcam hd,peripherals,2,55.00,2025-01-18T17:00:00
